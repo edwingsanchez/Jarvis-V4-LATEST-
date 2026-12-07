@@ -1,0 +1,23 @@
+# Configuration file with private API keys & personal user memory/schedules
+config.json
+hardware_config.json
+memory.json
+schedules.json
+protocols.json
+chat_history.json
+payment_vault.bin
+proactive_state.json
+
+# Python caches and artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.spec
+
+# Storage directories (including per-model subfolders inside models/)
+models/*
+cad_models/*
+presentations/*
+images/*.png
+!images/.gitkeep
+!models/.gitkeep

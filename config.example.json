@@ -1,0 +1,46 @@
+{
+    "ai_provider": "DeepSeek",
+    "deepseek_api_key": "",
+    "deepseek_model": "deepseek-v4-pro",
+    "gemini_api_key": "",
+    "gemini_model": "gemini-3.5-flash",
+    "homeassistant_url": "http://localhost:8123",
+    "homeassistant_token": "",
+    "user_name": "",
+    "user_title": "Señor",
+    "about_me": "",
+    "personality_style": "Clásico Stark (Sofisticado y leal)",
+    "tts_speed": "+0%",
+    "hud_opacity": 0.62,
+    "wake_word_required": true,
+    "pc_monitor_enabled": true,
+    "ram_alert_threshold_pct": 92,
+    "temp_alert_threshold_c": 85,
+    "cpu_alert_threshold_pct": 95,
+    "low_battery_warn_pct": 25,
+    "proactive_enabled": true,
+    "proactive_morning_brief": true,
+    "proactive_break_reminder": true,
+    "proactive_break_minutes": 120,
+    "cad_default_program": "FreeCAD",
+    "cad_program_path": "",
+    "apps": [
+        {
+            "name": "Reminders",
+            "path": "[Integrada Nativamente]",
+            "id": "reminders",
+            "type": "App nativo"
+        },
+        {
+            "name": "Image to CAD",
+            "path": "[Integrada Nativamente]",
+            "id": "image-to-model-cad",
+            "type": "App nativo"
+        },
+        {
+            "name": "Chrome",
+            "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+            "type": "Programa externo"
+        }
+    ]
+}
